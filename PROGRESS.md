@@ -1,6 +1,6 @@
 # MarketFlow project progress
 
-Updated: 2026-12-30
+Updated: 2026-12-31
 
 ## Current gate
 
@@ -28,6 +28,14 @@ remain.
   declared before all early returns, preserving React hook order across loading,
   sign-in and authenticated states. Verified with typecheck, build, npm tests,
   and a live browser reload showing the Dashboard.
+- **DONE** — Published the Render Blueprint with the API explicitly configured
+  for Render's free compute plan (commit `29a0c6e` on
+  `marketflow-upload`) to avoid opting into paid compute.
+- **BLOCKED** — Render is ready for its Blueprint environment setup, but no
+  deployment has been started. It requires the Neon `test` branch URL and
+  credentials, Firebase browser/Admin configuration, and the bootstrap admin
+  UID to be entered through Render's secure settings. No card details or
+  application secrets were entered or shared.
 
 - **DONE** — Added [FINAL_REPORT.md](./FINAL_REPORT.md) with itemized Stage 1–8
   status, validation evidence, safety blockers, owner prerequisites, and the
