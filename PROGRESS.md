@@ -36,6 +36,10 @@ remain.
   credentials, Firebase browser/Admin configuration, and the bootstrap admin
   UID to be entered through Render's secure settings. No card details or
   application secrets were entered or shared.
+- **DONE** — After explicit confirmation, deleted Neon branches
+  `marketflow-6mo-demo` and `mcp-migration-2026-12-17T06-43-06`. Verified that
+  `test` remains ready and `production` remains the primary/default branch.
+  No application credentials, schema, or business data were changed.
 
 - **DONE** — Added [FINAL_REPORT.md](./FINAL_REPORT.md) with itemized Stage 1–8
   status, validation evidence, safety blockers, owner prerequisites, and the
