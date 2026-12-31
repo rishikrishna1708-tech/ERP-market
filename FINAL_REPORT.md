@@ -149,9 +149,14 @@ remain incomplete or unverified.
 - **NOT VERIFIED** — HTTPS, exact production CORS against live origins,
   monitoring/error reporting providers, real backup execution, restore testing,
   container deployment and rollback were not executed.
-- **BLOCKED** — No deployment was performed. Hosting account access and an
-  approved staging environment are unavailable; production deployment was not
-  attempted.
+- **DONE (configuration only)** — Connected Render to GitHub branch
+  `marketflow-upload` and published an explicit free API plan in commit
+  `29a0c6e`. No paid plan or card details were supplied.
+- **BLOCKED** — No deployment was performed. The Render Blueprint requires
+  the owner to enter the Neon `test` branch credentials and Firebase settings
+  in Render, upload the Firebase Admin secret file, and provide the verified
+  bootstrap administrator UID. No application secrets were entered or shared.
+  Production deployment was not attempted.
 
 ## Stage 8 — extras
 
