@@ -29,6 +29,10 @@ At repository root, the `render.yaml` blueprint creates:
 - `/api/v1/health` backend health check
 - SPA fallback routing
 
+The API is configured for Render's free instance to avoid unexpected charges.
+Free instances can spin down when idle, so the first request after inactivity
+may take longer. Change the API plan only after choosing a paid plan in Render.
+
 In Render Dashboard:
 
 1. Create a new Blueprint from the GitHub repository.
