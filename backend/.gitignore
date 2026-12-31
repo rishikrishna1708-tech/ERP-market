@@ -1,0 +1,8 @@
+.env
+*.env
+*.json
+!package.json
+/target/
+.idea/
+.vscode/
+*.log

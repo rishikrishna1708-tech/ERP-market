@@ -1,0 +1,44 @@
+batch_id: marketflow-final-continuation
+status: completed_with_external_blockers
+source_status:
+  plan_artifact: absent
+  feature_spec: absent
+  constitution: absent
+  implementation_plan: absent
+implemented:
+  - npm_test_entry
+  - frontend_route_lazy_loading
+  - api_test_default_port_correction
+  - frontend_dockerfile
+  - backend_dockerfile
+  - docker_compose_staging_template
+  - nginx_reverse_proxy_template
+  - staging_and_production_environment_templates
+  - ci_workflow
+  - neon_backup_restore_templates
+  - deployment_guide
+  - admin_guide
+  - english_cashier_guide
+  - tamil_cashier_guide
+verification:
+  npm_typecheck: PASS
+  npm_build: PASS
+  npm_test: PASS_4
+  npm_test_e2e: PASS_4
+  mvn_clean_test: PASS_64
+warnings:
+  - severity: HIGH
+    message: Neon test branch identity could not be confirmed; no database writes or migrations were performed.
+  - severity: HIGH
+    message: Authenticated end-to-end role and business-flow verification remains blocked by unavailable credentials.
+  - severity: MEDIUM
+    message: Java 25 upgrade could not be validated because the local runtime is Java 21.
+  - severity: MEDIUM
+    message: Payment, WhatsApp/SMS, delivery, Tally, e-invoice and hardware integrations require external accounts or hardware.
+neon_confirmation:
+  project_id: withered-paper-69954728
+  endpoint: ep-holy-river-bi38pq2s.c-5.ap-southeast-1.aws.neon.tech
+  branch_id: br-broad-moon-bira83od
+  branch_name: "[default] production"
+  test_branch_confirmed: false
+  database_writes_performed: false

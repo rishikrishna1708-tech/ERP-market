@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="forest" x1="120" y1="70" x2="1450" y2="950" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172B27"/>
+      <stop offset=".52" stop-color="#294C3D"/>
+      <stop offset="1" stop-color="#101D1C"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0" cy="0" r="1" gradientTransform="matrix(0 610 -760 0 1190 110)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8E9AC" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#D8E9AC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#B9D985"/>
+      <stop offset="1" stop-color="#477A53"/>
+    </linearGradient>
+    <linearGradient id="fruit" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFC879"/>
+      <stop offset="1" stop-color="#E46E4E"/>
+    </linearGradient>
+    <linearGradient id="citrus" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F8DB78"/>
+      <stop offset="1" stop-color="#E5A94E"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#forest)" d="M0 0h1600v1000H0z"/>
+  <path fill="url(#sun)" d="M0 0h1600v1000H0z"/>
+  <path d="M0 816c180-54 323-51 475 2 146 51 292 57 426 16 214-66 397-67 699 35v131H0V816Z" fill="#132320" fill-opacity=".72"/>
+  <g opacity=".82" stroke="#C9DEA0" stroke-opacity=".44" stroke-width="4">
+    <path d="M1131 30c-84 117-104 231-62 344M1301 0c-52 138-49 256 8 355M1465 69c-36 104-31 202 12 292"/>
+    <path d="M1162 129c-87-76-155-86-204-30 20 85 91 119 212 102M1247 191c81-89 159-105 234-48-25 99-101 144-229 131M1330 91c-83-57-151-58-204-2 23 73 91 100 204 81M1406 258c75-68 146-77 212-28-19 82-87 119-205 107"/>
+  </g>
+  <g opacity=".72">
+    <path d="M130 112c103 39 166 106 188 202-96 25-181-8-253-99 11-43 32-77 65-103Z" fill="url(#leaf)"/>
+    <path d="M286 308C241 215 190 153 130 112" stroke="#E4EDC6" stroke-opacity=".55" stroke-width="5"/>
+    <path d="M0 321c103-63 197-74 282-33-20 97-91 163-212 198C30 441 7 386 0 321Z" fill="#679665"/>
+    <path d="M281 288C184 293 114 323 70 396" stroke="#D8E7B5" stroke-opacity=".58" stroke-width="5"/>
+    <path d="M1550 405c-84-33-142-89-173-169 72-40 147-34 226 18v120l-53 31Z" fill="#83A95F"/>
+    <path d="M1380 237c45 79 96 135 153 168" stroke="#E4EDC6" stroke-opacity=".55" stroke-width="5"/>
+  </g>
+  <g opacity=".96">
+    <path d="M1015 730c10-113 112-181 244-149 108 27 149 121 126 237-32 157-136 206-253 159-98-39-129-137-117-247Z" fill="url(#fruit)"/>
+    <path d="M1136 588c-9-56 14-99 62-126 22 42 17 81-16 118" stroke="#C7D994" stroke-width="14" stroke-linecap="round"/>
+    <path d="M1194 594c37-47 84-60 141-39-29 54-75 72-139 53" fill="#A4C574"/>
+    <path d="M1344 778c-2-93 54-153 147-158 69 47 89 117 61 208-35 111-116 151-194 103-44-27-62-79-54-153Z" fill="url(#citrus)"/>
+    <path d="M1434 628c-6-37 8-65 41-84 14 29 10 54-12 77" stroke="#B6CF7A" stroke-width="11" stroke-linecap="round"/>
+    <path d="M880 831c6-87 63-132 153-119 74 11 109 70 101 165-9 102-70 158-151 142-76-15-110-80-103-188Z" fill="#779D61"/>
+    <path d="M954 719c-9-45 8-78 50-98 17 35 13 65-16 94" stroke="#CBDD9C" stroke-width="12" stroke-linecap="round"/>
+    <path d="M985 721c30-38 69-49 116-31-23 45-61 60-113 45" fill="#C5D990"/>
+  </g>
+  <g opacity=".55" fill="#D7E5B4">
+    <circle cx="847" cy="230" r="4"/><circle cx="995" cy="372" r="3"/><circle cx="1513" cy="522" r="4"/>
+    <circle cx="1018" cy="488" r="3"/><circle cx="1285" cy="450" r="4"/><circle cx="765" cy="546" r="3"/>
+  </g>
+</svg>
